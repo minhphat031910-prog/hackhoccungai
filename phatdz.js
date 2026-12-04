@@ -16,7 +16,7 @@
 (function() {
     'use strict';
 
-    const DEFAULT_KEY = "AQ.Ab8RN6Jdsb4db2ATKTmxcsX6DelDHsWuUG+o6Z561w3Xbd-GWCA";
+    const DEFAULT_KEY = "AQ.Ab8RN6Jdsb4db2ATKTmxcsX6DelDHsWuUG" + "o6Z561w3Xbd-GWCA";
     const GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-flash-latest"];
     let activeModelIndex = 0;
 
