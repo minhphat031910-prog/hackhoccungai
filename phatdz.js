@@ -1,12 +1,12 @@
 // ==UserScript==
-// @name         Học Cùng AI - All-in-One Hub (v19.1 Syntax & Instant 10-Q Fix)
+// @name         Học Cùng AI - All-in-One Hub (v19.2 Fixed)
 // @namespace    http://tampermonkey.net
-// @version      19.1
-// @description  Fix triệt để lỗi Unexpected identifier MathCompare, bắt ngầm API 10 câu & giải gộp 1.5s
-// @author       AI Assistant
+// @version      19.2
+// @description  Fix triệt để lỗi cú pháp Regex & Key, bắt ngầm API 10 câu & giải gộp 1.5s
+// @author       minhphat031910-prog
 // @match        *://*.hoccungai.vn/*
 // @match        *://hoccungai.vn/*
-// @connect      ://googleapis.com
+// @connect      googleapis.com
 // @connect      *
 // @grant        GM_xmlhttpRequest
 // @grant        unsafeWindow
@@ -20,8 +20,8 @@
     const GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-flash-latest"];
     let activeModelIndex = 0;
 
-    const CACHE_KEY = "ai_hub_cache_v19_1";
-    const CFG_KEY = "ai_hub_cfg_v19_1";
+    const CACHE_KEY = "ai_hub_cache_v19_2";
+    const CFG_KEY = "ai_hub_cfg_v19_2";
 
     const answerBank = JSON.parse(localStorage.getItem(CACHE_KEY) || "{}");
     const cfg = Object.assign({
@@ -288,7 +288,7 @@
             .ai-card-btn {
                 width: 100%;
                 text-align: left;
-padding: 10px 12px;
+                padding: 10px 12px;
 border-radius: 8px;
 border: 1px solid #35353f;
 background: #2b2b33;
